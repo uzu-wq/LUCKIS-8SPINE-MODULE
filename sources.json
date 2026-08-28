@@ -3,8 +3,29 @@
     {
       "id": "jamendo-source",
       "name": "Jamendo",
+      "pkg": "com.luckis.module.jamendo",
+      "file": "module.js",
+      "download": "https://raw.githubusercontent.com/uzu-wq/LUCKIS-8SPINE-MODULE/2700733ff8d811a509b9fa9a440a18a134e2ffd7/module.js",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/uzu-wq/LUCKIS-8SPINE-MODULE/2700733ff8d811a509b9fa9a440a18a134e2ffd7/module.js"
+      "code": 100,
+      "type": "MODULE",
+      "author": "you",
+      "description": "Search and stream tracks from Jamendo (Creative Commons).",
+      "tags": ["CC", "FREE"],
+      "featured": false,
+      "trusted": false,
+      "nsfw": false,
+      "size": 1500,
+      "lang": "all",
+      "folder": "modules",
+      "sources": [
+        {
+          "name": "Jamendo",
+          "lang": "all",
+          "id": "jamendo-source",
+          "baseUrl": "https://raw.githubusercontent.com/uzu-wq/LUCKIS-8SPINE-MODULE/2700733ff8d811a509b9fa9a440a18a134e2ffd7/"
+        }
+      ]
     }
   ]
 }
