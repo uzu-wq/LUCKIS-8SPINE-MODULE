@@ -1,0 +1,10 @@
+{
+  "music": [
+    {
+      "id": "jamendo-source",
+      "name": "Jamendo",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/uzu-wq/LUCKIS-8SPINE-MODULE/main/module.js"
+    }
+  ]
+}
