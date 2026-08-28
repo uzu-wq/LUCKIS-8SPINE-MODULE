@@ -43,4 +43,4 @@ const JAMENDO_MODULE = {
     }
 };
 
-module.exports = JAMENDO_MODULE;
+return JAMENDO_MODULE;
